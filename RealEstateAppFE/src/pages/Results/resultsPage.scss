@@ -1,0 +1,88 @@
+.resultsPage {
+  width: 100vw;
+}
+
+.propertyList {
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  row-gap: 50px;
+  padding: 30px 100px;
+  
+}
+
+.results {
+  display: grid;
+  justify-content: center;
+  grid-template-areas:
+    "propertyImage propertyImage"
+    "propertyPrice propertyPrice"
+    "propertyTitle propertyTitle"
+    "propertyInfo propertyInfo";
+  grid-template-rows: minmax(0, 7fr) minmax(0, 1fr) minmax(0, 1fr) minmax(
+      0,
+      1fr
+    );
+    grid-template-columns: 100%;
+  font-family: "Alice", "sans-serif";
+  border: 1pt solid black;
+  
+  overflow: hidden;
+
+  border-radius: 25px;
+  width: 40vw;
+  aspect-ratio: 1/1;
+  background-color: rgb(246, 245, 244);
+
+  #propertyImg {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    display: block;
+    grid-area: propertyImage;
+    object-fit: cover;
+    overflow: clip;
+  }
+
+  h4 {
+    display: inline-block;
+  }
+  #address {
+    grid-area: propertyTitle;
+  }
+
+  #price {
+    grid-area: propertyPrice;
+   
+  }
+  .propertyInfo {
+
+    grid-area: propertyInfo;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:10px;
+    #bedrooms {
+      
+      
+    }
+    #bedroomsImg {
+      
+      height: 25px;
+    }
+    #bathrooms {
+      
+    }
+
+    #bathroomsImg {
+     
+      height: 25px;
+    }
+  }
+}
+
+#price, #address, .propertyInfo{
+    margin: 0px 0px 0px 10px;
+    align-self: center;
+
+}

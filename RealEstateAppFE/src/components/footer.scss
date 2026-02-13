@@ -1,0 +1,56 @@
+.footerA {
+    align-items: center;
+    display: flex;
+    flex-direction: column; 
+    gap:10pt;
+}
+
+.logoFooterImg{
+    width:170pt;
+    padding:25pt;
+}
+
+.socialIcon {
+  width: 20pt;
+  height: 20pt;
+}
+
+.birdWave {
+  position: absolute;
+  left: 0pt;
+}
+
+.socialsIcons {
+    display: flex;
+    flex-direction: row;
+    gap: 20pt;
+  }
+
+  .footerLinks{
+    display: flex;
+    flex-direction: row;
+    gap:20pt;
+  }
+
+  .columnList{
+    text-align: center;
+    
+    ul{
+        list-style: none;
+        padding: 0pt;
+       li{
+         margin-bottom: 10pt;
+       }
+    }
+  }
+
+  .footerLinkColumn {
+    text-decoration: none;
+    color: black;
+  }
+
+  .footerLegal{
+    text-align: center;
+    font-size: 10pt;
+    margin-bottom: 10pt;
+  }

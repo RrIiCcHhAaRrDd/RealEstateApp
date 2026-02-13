@@ -1,0 +1,57 @@
+.radio_buttons {
+  display: flex;
+  justify-content: center;
+  gap: 5pt;
+    > * {
+      background-color: rgba(1, 1, 1, 0.4);
+      color: white;
+    }
+    input {
+      display: none;
+    }
+
+  &:not(:hover) {
+    input[type="radio"]:checked + label {
+      background-color: white;
+      color: steelblue;
+      font-weight: bolder;
+    }
+  }
+
+  &:hover {
+    input[type="radio"]:checked + label {
+      font-weight: bolder;
+    }
+    input[type="radio"]:checked:hover + label {
+      background-color: white;
+      font-weight: bold;
+
+      &:hover {
+        background-color: white;
+        color: steelblue;
+      }
+    }
+  }
+
+  //when checked and not hovered = bold and bg, when checked and hovered = bold and bg, hovered
+
+  .rent_buy_options {
+    cursor: pointer;
+    display: inline-block;
+    border-radius: 5pt;
+    //background-color: rgba(1, 1, 1, 0.4);
+    margin: 1pt;
+    height: 30pt;
+    align-content: center;
+    width: 5vw;
+    text-align: center;
+    box-sizing: border-box;
+    box-shadow: 2px 2px 2px black;
+    backdrop-filter: blur(1px);
+
+    &:hover {
+      background-color: white;
+      color: steelblue;
+    }
+  }
+}

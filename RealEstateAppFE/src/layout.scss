@@ -1,0 +1,23 @@
+@import "./responsive.scss";
+
+
+.viewport_1{
+    width:100vw;
+    background-color: white;
+    height:100vh;
+
+
+    @include small{
+        background-color: red;
+    }
+    @include medium{
+        background-color: green;
+    }
+    @include large{
+        background-color: blue;
+    }
+  
+  }
+  
+  
+ 

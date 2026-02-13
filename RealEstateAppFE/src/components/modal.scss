@@ -1,0 +1,192 @@
+.modal {
+  height: 100%;
+  justify-items: center;
+  width: 100%;
+  h2 {
+    margin-top: 0pt;
+    font-family: "Alice", "sans-serif";
+    font-size: 30pt;
+  }
+}
+
+.filterContainer {
+  text-align: start;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 10pt;
+  width: 82%;
+
+  div {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    font-weight: 500;
+
+    h3 {
+      flex: 100%;
+    }
+  }
+}
+
+.radioLabel {
+  input[type="radio"] {
+    display: none;
+  }
+
+  &:not(:hover) {
+    input[type="radio"]:checked + label {
+      background-color: white;
+      color: steelblue;
+      font-weight: bolder;
+    }
+  }
+
+  &:hover {
+    input[type="radio"]:checked + label {
+      font-weight: bolder;
+    }
+    input[type="radio"]:checked:hover + label {
+      background-color: white;
+      font-weight: bold;
+      &:hover {
+        background-color: white;
+        color: steelblue;
+      }
+    }
+  }
+
+  .filterLabels {
+    display: inline-block;
+    border: 1px solid black;
+    height: 40px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 2px;
+    background-color: rgb(189, 208, 224);
+    text-align: center;
+  }
+}
+
+.modalStyle {
+  position: fixed;
+  top: 0pt;
+  left: 0pt;
+  z-index: 1000;
+  overflow: auto;
+  height: 100%;
+  width: 100vw;
+}
+.modalStyle::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  background-image: url("/src/assets/homescreen_bg.JPG");
+  background-size: auto 100vh;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: rgba(255, 255, 255, 0.5); /* Semi-transparent background */
+  /* If blurring a background image, set it here instead of background-color */
+  filter: blur(2px); /* The blur effect */
+  z-index: -1; /* Sends the blurred pseudo-element behind the content */
+}
+
+.numericalFilters {
+  label {
+    width: 40pt;
+  }
+}
+
+.modalForm {
+  width: 45vw;
+  min-width: fit-content;
+  padding: 0pt 0pt 20pt 0pt;
+  background-color: white;
+  justify-self: center;
+  margin-bottom: 30pt;
+  margin-top: 30pt;
+  border-radius: 15pt;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff2ef;
+  box-shadow: 0pt 0pt 66pt 0pt rgb(0 0 0);
+
+  button {
+    background-color: transparent;
+    color: black;
+    align-self: end;
+    padding: 4pt;
+
+    &:hover {
+      color: grey;
+    }
+    svg {
+      width: 20pt;
+      height: 20pt;
+    }
+  }
+}
+.propertyType {
+  div {
+    label {
+      width: fit-content;
+      min-width: 40pt;
+    }
+  }
+}
+
+#searchModal {
+  display: none;
+}
+
+.searchBar {
+  width: 82%;
+  height: 30pt;
+}
+
+.textAndButton {
+  width: 100%;
+  height: inherit;
+
+  input[type="text"] {
+    height: inherit;
+    border-radius: 5pt;
+    border-radius: 13px 0px 0px 13px;
+    width: 85%;
+  }
+  label {
+    height: inherit;
+    background-color: #305f85;
+    display: inline-block;
+    vertical-align: top;
+    width: 15%;
+    color: white;
+    font-family: "DM Serif Text";
+
+    &:hover {
+      background-color: darkblue;
+      font-weight: 800;
+    }
+  }
+}
+
+.filterOptions {
+  display: flex;
+  flex-direction: row;
+  gap: 10pt;
+}
+
+.filterHeaders {
+  font-family: "Alice", "sans-serif";
+  font-size: 18pt;
+}
+
+#price {
+  font-size: 16pt;
+  font-family: "Alice", "sans-serif";
+  margin-top: 0pt;
+}

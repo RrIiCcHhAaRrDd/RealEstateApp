@@ -1,0 +1,118 @@
+.viewport_2 {
+  height: 100vh;
+}
+
+.home_center {
+  position: absolute;
+  width: 40%;
+}
+.threeBarContainer {
+  justify-items: center;
+  height: 40%;
+  min-height: fit-content;
+}
+
+.threeBar {
+  display: flex;
+  flex-direction: row;
+  gap: 5vw;
+  width: 60vw;
+  justify-content: center;
+  gap: 5pt;
+
+  img {
+    width: 10vw;
+  }
+
+  .birdBar {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Alice", serif;
+    text-align: center;
+    width: 20vw;
+
+    h2 {
+      margin: 0pt;
+      height: 50pt;
+      padding: 5pt;
+    }
+    h3 {
+      margin: 0pt;
+    }
+  }
+}
+
+#image_container {  
+    --bgWidth:100vw;
+  background-image: url("../../assets/homescreen_bg.jpg");
+  background-size: 100vw;
+  height:calc(var(--bgWidth)/3.09);
+  background-color: #d6f0fd;
+  
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-repeat: no-repeat;
+  background-position-x: center;
+  background-position-y: top;
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: overlay;
+  border-radius: 9.5pt;
+  margin: 1pt;
+  width: 99.1vw;
+}
+
+.viewport_2 {
+  height: 100vh;
+}
+
+.testimonials {
+  height: fit-content;
+  padding: 20pt;
+  justify-items: center;
+  width: 80vw;
+  justify-content: center;
+  background-color: white;
+  display: flex;
+  justify-self: center;
+
+  h2 {
+    color: white;
+    font-family: "Alice", serif;
+  }
+}
+
+.testimonialTitle {
+  text-align: start;
+  place-content: center;
+  width:40vw;
+
+  h2 {
+    font-family: "Alice", serif;
+    color: black;
+    font-size: 35pt;
+  }
+}
+
+.testimonial_section {
+    border-radius: 10%;
+    padding:25pt;
+    height:100%;
+    box-sizing: border-box;
+    background-color: rgb(246, 245, 244);
+  img {
+    width: 100pt;
+    border-radius: 100%;
+  }
+  h3{
+    font-weight:600;
+  }
+
+  h4 {
+    font-weight: 300;
+  }
+}
