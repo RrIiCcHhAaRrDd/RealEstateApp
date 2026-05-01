@@ -1,0 +1,100 @@
+.propertyColumn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 5vh;
+    min-width: fit-content;
+    justify-self: center;
+    width: 80vw;
+}
+
+.propertyDetailsContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.propertyDetails {
+    font-size: 18pt;
+    align-self: flex-start;
+}
+
+
+.propertyBandB {
+    display: grid;
+    grid-template:
+        [row1-start] "bedroomImg bathroomImg parkingImg" 40pt [row1-end] [row2-start] "bedroomText bathroomText parkingText" 30pt [row2-end]/ 60pt 80pt 80pt;
+
+    place-items: center;
+
+    h4 {
+        font-weight: 400;
+    }
+
+
+    #bedroomsImg {
+        grid-area: bedroomImg;
+    }
+
+    #bathroomsImg {
+        grid-area: bathroomImg;
+    }
+
+    #bedrooms {
+        grid-area: bedroomText;
+    }
+
+    #bathrooms {
+        grid-area: bathroomText;
+    }
+
+    img {
+        width: 40pt;
+        height: 40pt;
+    }
+}
+
+.propertyAgent {
+
+    align-self: start;
+    border: 1px solid black;
+    width: 200pt;
+
+
+    #office {
+        color: white;
+        background-color: black;
+        height: 40pt;
+        place-self: center;
+        width: 100%;
+        align-content: center;
+        text-align: center;
+    }
+
+    #agent {
+        color: black;
+        background-color: white;
+        height: 40pt;
+        place-self: center;
+        width: 100%;
+        align-content: center;
+        text-align: center;
+        font-weight: 400;
+    }
+
+    h3 {
+        margin: 0pt
+    }
+}
+
+.propertyDescription {
+    width: 60vw;
+    border: 1px solid black;
+    padding: 20px;
+    font-size: 16pt;
+    text-align: justify;
+}

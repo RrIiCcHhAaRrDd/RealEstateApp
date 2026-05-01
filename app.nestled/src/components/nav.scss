@@ -1,0 +1,54 @@
+nav {
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    top: 0pt;
+    font-family: "Inter", sans-serif;
+    width: 50vw;
+    place-self: center;
+
+
+    .logo {
+        width: 20vw;
+        margin-right: 14vw;
+
+        img {
+            width: 120pt;
+        }
+    }
+
+    .navLinks {
+        width: 60vw;
+        display: flex;
+        justify-content: space-between;
+
+        a {
+
+            text-decoration: none;
+            color: black;
+            font-size: 16px;
+            max-width: 50pt;
+            min-width: 50pt;
+            max-height: 20pt;
+            min-height: 40pt;
+            width: 50pt;
+            place-content: center;
+
+
+            &:hover {
+                font-weight: bolder;
+                font-size: 18px;
+                max-width: 50pt;
+                min-width: 50pt;
+                max-height: 20pt;
+                min-height: 40pt;
+                width: 50pt;
+                overflow: visible;
+            }
+
+
+        }
+    }
+}
